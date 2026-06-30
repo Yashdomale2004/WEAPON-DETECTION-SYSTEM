@@ -1,0 +1,7 @@
+*.pt
+runs/
+screenshots/
+dataset/
+weights/
+__pycache__/
+*.pyc

@@ -1,0 +1,12 @@
+path: dataset  # dataset root dir
+train: images/train  # train images (relative to 'path')
+val: images/val  # val images (relative to 'path')
+test: images/test # test images (optional)
+
+# Classes
+names:
+  0: pistol
+  1: revolver
+  2: rifle
+  3: shotgun
+  4: knife
